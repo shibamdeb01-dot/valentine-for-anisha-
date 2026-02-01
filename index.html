@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Anisha 💖</title>
+<style>
+body {
+  background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  padding: 40px;
+  color: #fff;
+}
+h1 {
+  font-size: 2.5em;
+}
+p {
+  font-size: 1.3em;
+}
+button {
+  font-size: 1.2em;
+  padding: 15px 30px;
+  margin: 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+#yes {
+  background-color: #ff4d6d;
+  color: white;
+}
+#no {
+  background-color: #555;
+  color: white;
+}
+#result {
+  margin-top: 30px;
+  font-size: 1.8em;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💌 Hey Anisha 💌</h1>
+
+<p>
+From the moment you came into my life,  
+you made everything a little brighter ✨  
+So I wanted to ask you something special… 💖
+</p>
+
+<h2>🌹 Will you be my Valentine? 🌹</h2>
+
+<button id="yes" onclick="yesClick()">YES 💖🥰</button>
+<button id="no" onclick="noClick()">NO 😢</button>
+
+<div id="result"></div>
+
+<script>
+function yesClick() {
+  document.getElementById("result").innerHTML =
+  "🥰💖💞 YAYYYY!!! 💞💖🥰<br><br>" +
+  "You just made Shibam the happiest person alive 😘🌍<br>" +
+  "I can’t wait to make this Valentine unforgettable with you 🌹✨";
+}
+
+function noClick() {
+  document.getElementById("result").innerHTML =
+  "😢💔<br><br>" +
+  "Oh no… my heart just went 💔<br>" +
+  "But you’re still special 💐";
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Anisha 💖</title>
+
+<style>
+body {
+  background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+  color: #fff;
+}
+h1 { font-size: 2.5em; }
+p { font-size: 1.3em; }
+button {
+  font-size: 1.2em;
+  padding: 15px 30px;
+  margin: 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+#yes {
+  background-color: #ff4d6d;
+  color: white;
+}
+#no {
+  background-color: #555;
+  color: white;
+}
+#result {
+  margin-top: 30px;
+  font-size: 1.8em;
+}
+iframe {
+  display: none; /* hide video */
+}
+</style>
+</head>
+
+<body>
+
+<h1>💌 Hey Anisha 💌</h1>
+
+<p>
+From the moment you came into my life,  
+you made everything a little brighter ✨  
+So I wanted to ask you something special… 💖
+</p>
+
+<h2>🌹 Will you be my Valentine? 🌹</h2>
+
+<button id="yes" onclick="yesClick()">YES 💖🥰</button>
+<button id="no" onclick="noClick()">NO 😢</button>
+
+<div id="result"></div>
+
+<!-- Hidden YouTube player -->
+<div id="music"></div>
+
+<script>
+function yesClick() {
+  document.getElementById("result").innerHTML =
+    "🥰💖💞 YAYYYY!!! 💞💖🥰<br><br>" +
+    "You just made Shibam the happiest person alive 😘🌍<br>" +
+    "Tu hi mera… tu hi meri jaan 💕🌹";
+
+  document.getElementById("music").innerHTML =
+    '<iframe width="0" height="0" ' +
+    'src="https://www.youtube.com/embed/OKBMCL-frPU?start=140&autoplay=1" ' +
+    'allow="autoplay"></iframe>';
+}
+
+function noClick() {
+  document.getElementById("result").innerHTML =
+    "😢💔<br><br>" +
+    "Oh no… my heart just broke a little 💔<br>" +
+    "But you’re still special 🌧️💐";
+}
+</script>
+
+</body>
+</html>
